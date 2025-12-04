@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rohan\\OneDrive\\Documents\\IIC - LAST YEAR\\Application Develoment\\ApplicationDevelopment - Week6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9340F9AB-4883-4E8A-B5CC-558A677384B5}|Tasks6\\Tasks6.csproj|c:\\users\\rohan\\onedrive\\documents\\iic - last year\\application develoment\\applicationdevelopment - week6\\tasks6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9340F9AB-4883-4E8A-B5CC-558A677384B5}|Tasks6\\Tasks6.csproj|solutionrelative:tasks6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D015A82B-1124-4177-99F5-DD2EDD2EFC92}|Task5\\Task5.csproj|c:\\users\\rohan\\onedrive\\documents\\iic - last year\\application develoment\\applicationdevelopment - week6\\task5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D015A82B-1124-4177-99F5-DD2EDD2EFC92}|Task5\\Task5.csproj|solutionrelative:task5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0298B73-7891-46A5-B947-1D5D3F2640B3}|Task4\\Task4.csproj|c:\\users\\rohan\\onedrive\\documents\\iic - last year\\application develoment\\applicationdevelopment - week6\\task4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0298B73-7891-46A5-B947-1D5D3F2640B3}|Task4\\Task4.csproj|solutionrelative:task4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB951890-9E8D-48DF-8B5D-5F33F2282BBF}|Task3\\Task3.csproj|c:\\users\\rohan\\onedrive\\documents\\iic - last year\\application develoment\\applicationdevelopment - week6\\task3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB951890-9E8D-48DF-8B5D-5F33F2282BBF}|Task3\\Task3.csproj|solutionrelative:task3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F508BEC-B947-4491-9547-AC4A476F1C79}|Task2\\Task2.csproj|c:\\users\\rohan\\onedrive\\documents\\iic - last year\\application develoment\\applicationdevelopment - week6\\task2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F508BEC-B947-4491-9547-AC4A476F1C79}|Task2\\Task2.csproj|solutionrelative:task2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F508BEC-B947-4491-9547-AC4A476F1C79}|Task2\\Task2.csproj|c:\\users\\rohan\\onedrive\\documents\\iic - last year\\application develoment\\applicationdevelopment - week6\\task2\\task2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3F508BEC-B947-4491-9547-AC4A476F1C79}|Task2\\Task2.csproj|solutionrelative:task2\\task2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1A0830C-F820-444A-AA37-27CC2C08213A}|Task1\\Task1.csproj|c:\\users\\rohan\\onedrive\\documents\\iic - last year\\application develoment\\applicationdevelopment - week6\\task1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1A0830C-F820-444A-AA37-27CC2C08213A}|Task1\\Task1.csproj|solutionrelative:task1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\OneDrive\\Documents\\IIC - LAST YEAR\\Application Develoment\\ApplicationDevelopment - Week6\\Tasks6\\Program.cs",
+              "RelativeDocumentMoniker": "Tasks6\\Program.cs",
+              "ToolTip": "C:\\Users\\rohan\\OneDrive\\Documents\\IIC - LAST YEAR\\Application Develoment\\ApplicationDevelopment - Week6\\Tasks6\\Program.cs",
+              "RelativeToolTip": "Tasks6\\Program.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAiwBEAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T03:43:55.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\OneDrive\\Documents\\IIC - LAST YEAR\\Application Develoment\\ApplicationDevelopment - Week6\\Task5\\Program.cs",
+              "RelativeDocumentMoniker": "Task5\\Program.cs",
+              "ToolTip": "C:\\Users\\rohan\\OneDrive\\Documents\\IIC - LAST YEAR\\Application Develoment\\ApplicationDevelopment - Week6\\Task5\\Program.cs",
+              "RelativeToolTip": "Task5\\Program.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAUwDwAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T03:41:22.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\OneDrive\\Documents\\IIC - LAST YEAR\\Application Develoment\\ApplicationDevelopment - Week6\\Task4\\Program.cs",
+              "RelativeDocumentMoniker": "Task4\\Program.cs",
+              "ToolTip": "C:\\Users\\rohan\\OneDrive\\Documents\\IIC - LAST YEAR\\Application Develoment\\ApplicationDevelopment - Week6\\Task4\\Program.cs",
+              "RelativeToolTip": "Task4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T03:40:16.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Task2",
+              "DocumentMoniker": "C:\\Users\\rohan\\OneDrive\\Documents\\IIC - LAST YEAR\\Application Develoment\\ApplicationDevelopment - Week6\\Task2\\Task2.csproj",
+              "RelativeDocumentMoniker": "Task2\\Task2.csproj",
+              "ToolTip": "C:\\Users\\rohan\\OneDrive\\Documents\\IIC - LAST YEAR\\Application Develoment\\ApplicationDevelopment - Week6\\Task2\\Task2.csproj",
+              "RelativeToolTip": "Task2\\Task2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-02T03:29:28.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\OneDrive\\Documents\\IIC - LAST YEAR\\Application Develoment\\ApplicationDevelopment - Week6\\Task3\\Program.cs",
+              "RelativeDocumentMoniker": "Task3\\Program.cs",
+              "ToolTip": "C:\\Users\\rohan\\OneDrive\\Documents\\IIC - LAST YEAR\\Application Develoment\\ApplicationDevelopment - Week6\\Task3\\Program.cs",
+              "RelativeToolTip": "Task3\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAUwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T03:15:50.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\OneDrive\\Documents\\IIC - LAST YEAR\\Application Develoment\\ApplicationDevelopment - Week6\\Task2\\Program.cs",
+              "RelativeDocumentMoniker": "Task2\\Program.cs",
+              "ToolTip": "C:\\Users\\rohan\\OneDrive\\Documents\\IIC - LAST YEAR\\Application Develoment\\ApplicationDevelopment - Week6\\Task2\\Program.cs",
+              "RelativeToolTip": "Task2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T02:47:12.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\OneDrive\\Documents\\IIC - LAST YEAR\\Application Develoment\\ApplicationDevelopment - Week6\\Task1\\Program.cs",
+              "RelativeDocumentMoniker": "Task1\\Program.cs",
+              "ToolTip": "C:\\Users\\rohan\\OneDrive\\Documents\\IIC - LAST YEAR\\Application Develoment\\ApplicationDevelopment - Week6\\Task1\\Program.cs",
+              "RelativeToolTip": "Task1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T02:36:53.524Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
